@@ -10,4 +10,4 @@
 
 $\color{#C8A2FF}{\text{A small reminder about myself!}}$
 
-I can be TOO MUCH of a enthusiastic person, often making a few crazy jokes. please tell me if any of my jokes hurt you or bother you!
+I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. please tell me if any of my jokes hurt you or bother you!
