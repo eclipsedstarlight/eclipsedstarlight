@@ -7,3 +7,6 @@
 ### $\color{#DCC6FF}{\text{Hello there, my favorite people~}}$
 
 <br clear="left">
+
+### $\color{#C8A2FF}{\text{A small reminder about myself!}}$
+I can be TOO MUCH of a enthusiastic person, often making a few crazy jokes. please tell me if any of my jokes hurt you or bother you!
