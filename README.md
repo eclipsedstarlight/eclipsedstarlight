@@ -2,6 +2,6 @@
 
 ### Hello there, my beloved bloated germs~
 
-$\color{#b58aff}{\text{Hello, EclipsedStarlight!}}$
+$\color{#DCC6FF}{\text{Hello, EclipsedStarlight!}}$
 
 <br clear="left">
