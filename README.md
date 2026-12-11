@@ -38,6 +38,11 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="500">
 <img src="https://cdn.phototourl.com/anon/2026-12-11-dd21aebe-2357-43c9-94a2-754c56932c36.png" width="200" align="left">
 
-[Ren!](https://github.com/Y1NGX1NG)
+<details>
+  <summary>My favorite people</summary>
+
+[Ren](https://github.com/Y1NGXING)
+
+</details>
 
 <br clear="left">
