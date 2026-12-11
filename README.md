@@ -8,7 +8,7 @@
 
 <br clear="left">
 
-<img src="https://cdn.phototourl.com/anon/2026-12-11-150fadcc-ad34-432d-8d8a-16cfa00468e3.png" width="150" align="left">
+<img src="https://cdn.phototourl.com/anon/2026-12-11-150fadcc-ad34-432d-8d8a-16cfa00468e3.png" width="150" align="right">
 
 $\color{#C8A2FF}{\text{A small reminder about myself!}}$
 
