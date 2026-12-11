@@ -41,7 +41,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <img src="https://cdn.phototourl.com/anon/2026-12-11-dd21aebe-2357-43c9-94a2-754c56932c36.png" width="200" align="left">
 
 <details>
-  <summary>My favorite people</summary>
+  <summary>   𓎆𓎆		my favorite people 	Ⳋ𑁯   </summary>
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=CAA1F7&width=435&lines=Rui+approves+of+these+people" alt="Typing SVG" /></a>
