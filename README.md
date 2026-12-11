@@ -2,6 +2,6 @@
 
 ### Hello there, my beloved bloated germs~
 
-Welcome to my GitHub profile!
+$\color{b58aff}{\text{Hello, EclipsedStarlight!}}$
 
 <br clear="left">
