@@ -41,7 +41,8 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <details>
   <summary>My favorite people</summary>
 
-[Ren](https://github.com/Y1NGXING) [Iroha](https://github.com/thesorrowingbody) [VIUNNELL!!](https://github.com/V1untildawn)
+[Ren](https://github.com/Y1NGXING) [Iroha](https://github.com/thesorrowingbody) [VIUNNELL!!](https://github.com/V1untildawn) [REII](https://github.com/reiningcloud)
+
 
 </details>
 
