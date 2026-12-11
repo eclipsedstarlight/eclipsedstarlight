@@ -26,4 +26,13 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 
 </details>
 
+<details>
+  <summary>My boundaries!</summary>
+
+ I really really really hate Zhongchi, I don't like getting shipped with other people for Zhongchi and I don't like the ship at all. No i don't enjoy getting shipped to a ship I don't like, otherwise I'll block you if you don't respect it.
+
+ I dislike friendship jokes, those jokes like for example "I don't want to be friends because blah blah blah" I really dislike it. I don't like those jokes, I hate them ALOT it makes me feel manipulated for no reason so please don't make friendship jokes to me or around me.
+
+</details>
+
 <img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="600">
