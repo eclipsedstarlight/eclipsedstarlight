@@ -41,7 +41,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <details>
   <summary>My favorite people</summary>
 
-[Ren](https://github.com/Y1NGXING) [Iroha](https://github.com/thesorrowingbody) [Viunnell!!](https://github.com/V1untildawn) [reii](https://github.com/reiningcloud) [zuzu](https://github.com/piercingveil) [lilii](https://github.com/3uphoriclove) [yu!](https://github.com/yuvskki) [Xylxyl](https://github.com/xooshi) [saturn!!](https://github.com/wonweek) [adii](https://github.com/adstremus) [eternitye](https://github.com/eternaliity) [ryu!](https://github.com/ScaraLatte) [Haruka!](https://github.com/WanderersWife)
+[Ren](https://github.com/Y1NGXING) [Iroha](https://github.com/thesorrowingbody) [Viunnell!!](https://github.com/V1untildawn) [reii](https://github.com/reiningcloud) [zuzu](https://github.com/piercingveil) [lilii](https://github.com/3uphoriclove) [yu!](https://github.com/yuvskki) [Xylxyl](https://github.com/xooshi) [saturn!!](https://github.com/wonweek) [adii](https://github.com/adstremus) [eternitye](https://github.com/eternaliity) [ryu!](https://github.com/ScaraLatte) [Haruka!](https://github.com/WanderersWife) [YUNNIEE](https://github.com/Xingqiukisser)
 
 
 </details>
