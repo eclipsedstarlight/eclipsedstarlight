@@ -16,13 +16,11 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 
 <br clear="right">
 
-<img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="600">
-
 <details>
-  <summary>About me ✨</summary>
+  <summary>		Reminders you need to know~ </summary>
 
-  - I love Rui.
-  - Zhongli is my favourite.
-  - Wonderhoy!!
+  - I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name
 
 </details>
+
+<img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="600">
