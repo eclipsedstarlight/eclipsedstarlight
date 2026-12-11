@@ -6,13 +6,13 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lobster+Two&pause=1000&color=DCCBF7&width=435&lines=Hmmm%2C+I'm+extremely+bored.;Perhaps+I+should+do+something+random%3F;Okay+just+kidding.;Probably" alt="Typing SVG" /></a>
 
 
-### $\color{#DCC6FF}{\text{Hello there, my favorite people~}}$
+### $\color{#DCC6FF}{\text{ 𐔌 𖧧 нєℓℓσ тнєяє му ƒανσяιтє ρєσρℓє~ ୭ ˚ . }}$
 
 <br clear="left">
 
 <img src="https://cdn.phototourl.com/anon/2026-12-11-150fadcc-ad34-432d-8d8a-16cfa00468e3.png" width="150" align="right">
 
-$\color{#C8A2FF}{\text{A small reminder about myself!}}$
+$\color{#C8A2FF}{\text{α ѕмαℓℓ яємιη∂єя αвσυт муѕєℓƒ}}$
 
 I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you.
 
