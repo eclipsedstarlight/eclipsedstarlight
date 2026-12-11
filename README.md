@@ -17,3 +17,12 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <br clear="right">
 
 <img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="600">
+
+<details>
+  <summary>About me ✨</summary>
+
+  - I love Rui.
+  - Zhongli is my favourite.
+  - Wonderhoy!!
+
+</details>
