@@ -8,6 +8,8 @@
 
 <br clear="left">
 
+<img src="https://cdn.phototourl.com/anon/2026-12-11-30c7a6c8-5603-4fe1-984c-656cbcba1601.png" width="150" align="left">
+
 $\color{#C8A2FF}{\text{A small reminder about myself!}}$
 
 I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you!
