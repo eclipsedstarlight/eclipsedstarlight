@@ -2,6 +2,6 @@
 
 ### Hello there, my beloved bloated germs~
 
-$\color{#DCC6FF}{\text{Hello, EclipsedStarlight!}}$
+$\color{#DCC6FF}{\text{		You have appeared in my domain}}$
 
 <br clear="left">
