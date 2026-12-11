@@ -4,8 +4,6 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lobster+Two&pause=1000&color=DCCBF7&width=435&lines=Hmmm%2C+I'm+extremely+bored.;Perhaps+I+should+do+something+random%3F;Okay+just+kidding.;Probably" alt="Typing SVG" /></a>
 
 
-### Hello there, my favorites~
-
-$\color{#DCC6FF}{\text{		You have appeared in my domain!}}$
+### $\color{#DCC6FF}{\text{Hello there, my favorite people~}}$
 
 <br clear="left">
