@@ -29,7 +29,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <details>
   <summary>My boundaries!</summary>
 
-<img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="left"> I really really really hate Zhongchi, I don't like getting shipped with other people for Zhongchi and I don't like the ship at all. No i don't enjoy getting shipped to a ship I don't like, otherwise I'll block you if you don't respect it.
+<img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> I really really really hate Zhongchi, I don't like getting shipped with other people for Zhongchi and I don't like the ship at all. No i don't enjoy getting shipped to a ship I don't like, otherwise I'll block you if you don't respect it.
 
  I dislike friendship jokes, those jokes like for example "I don't want to be friends because blah blah blah" I really dislike it. I don't like those jokes, I hate them ALOT it makes me feel manipulated for no reason so please don't make friendship jokes to me or around me.
 
