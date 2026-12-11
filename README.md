@@ -12,6 +12,8 @@
 
 $\color{#C8A2FF}{\text{A small reminder about myself!}}$
 
-I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you!
+I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you.
 
 <br clear="right">
+
+<img src="calm-coffee-zf0nl0g9.edgeone.dev" width="150"
