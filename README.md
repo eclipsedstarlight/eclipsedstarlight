@@ -16,4 +16,4 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 
 <br clear="right">
 
-<img src="https://kommodo.ai/i/nPqosuVBt0csMjCplZEf" width="150"
+![Rui](https://kommodo.ai/i/nPqosuVBt0csMjCplZEf)
