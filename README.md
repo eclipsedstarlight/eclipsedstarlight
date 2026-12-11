@@ -14,7 +14,7 @@
 
 $\color{#C8A2FF}{\text{α ѕмαℓℓ яємιη∂єя αвσυт муѕєℓƒ}}$
 
-I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you.
+◟˚ 𖥻  I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, often making a few crazy jokes. Please tell me if any of my jokes hurt you or bother you. ꒱ ˖ׄ  ୭
 
 <br clear="right">
 
@@ -22,9 +22,9 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
   <summary>		 𓎟 reminders you need to know about me! 𓂃 ₊ ⊹  𓎟 </summary>
 
 
- <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> 𓈈     ㆐    I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name I can also get annoyed to other people when I'm angry at someone/something else °.    ✿
+ <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> 𓈈     ㆐    I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name I can also get annoyed to other people when I'm angry at someone/something else .    ✿
 
- $\color{#D9C0FA}{\text{I also can get sensitive easily}}$ when someone says a rude comment and I can overthink it alot so please interact with caution to me! I can feel isolated when some of my comments are also ignored.
+ $\color{#D9C0FA}{\text{I also can get sensitive easily}}$ when someone says a rude comment and I can overthink it alot so please interact with caution to me! I can feel isolated when some of my comments are also ignored. ㅤ𓎐ㅤㅤ𓈒      𖤐　　۫
 
 </details>
 
@@ -33,7 +33,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 
 <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> I really really really hate Zhongchi, I don't like getting shipped with other people for Zhongchi and I don't like the ship at all. No i don't enjoy getting shipped to a ship I don't like, otherwise I'll block you if you don't respect it.
 
- I dislike friendship jokes, those jokes like for example $\color{#EED4F9}{\text{"I don't want to be friends because blah blah blah"}}$ I really dislike it. I don't like those jokes, I hate them ALOT it makes me feel manipulated for no reason so please don't make friendship jokes to me or around me.
+ I dislike friendship jokes, those jokes like for example $\color{#EED4F9}{\text{"I don't want to be friends because blah blah blah"}}$ I really dislike it. I don't like those jokes, I hate them ALOT it makes me feel manipulated for no reason so please don't make friendship jokes to me or around me. ⊹  𓈈   𓂂
 
 </details>
 
