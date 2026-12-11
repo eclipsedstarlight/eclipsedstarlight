@@ -19,7 +19,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 <br clear="right">
 
 <details>
-  <summary>		Reminders you need to know! </summary>
+  <summary>		 𓎟 reminders you need to know about me! 𓂃 ₊ ⊹  𓎟 </summary>
 
 
  <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name I can also get annoyed to other people when I'm angry at someone/something else.
@@ -29,7 +29,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 </details>
 
 <details>
-  <summary>My boundaries!</summary>
+  <summary>☆	 ִ  ࣪   ׅ   (  my boundaries⠀ )   ...</summary>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="right"> I really really really hate Zhongchi, I don't like getting shipped with other people for Zhongchi and I don't like the ship at all. No i don't enjoy getting shipped to a ship I don't like, otherwise I'll block you if you don't respect it.
 
