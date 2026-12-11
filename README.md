@@ -36,6 +36,6 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 </details>
 
 <p align="center">
-  <img src="https://cdn.phototourl.com/anon/2026-12-11-dd21aebe-2357-43c9-94a2-754c56932c36.png" width="200">
+  <img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="200">
   <img src="https://cdn.phototourl.com/anon/2026-12-11-dd21aebe-2357-43c9-94a2-754c56932c36.png" width="200">
 </p>
