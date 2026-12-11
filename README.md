@@ -20,7 +20,7 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
   <summary>		Reminders you need to know! </summary>
 
 
- I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name I can also get annoyed to other people when I'm angry at someone/something else.
+ <img src="https://cdn.phototourl.com/anon/2026-12-11-1569247f-a2d1-433a-81b9-c26022e9cce8.png" width="150" align="left"> I can get paranoid easily, my patience isn't thick nor thin. I have extreme anger issues, but I'm also easy to cool down. So talk to me very carefully when there's iwc or iwec in my name I can also get annoyed to other people when I'm angry at someone/something else.
 
  I also can get sensitive easily when someone says a rude comment and I can overthink it alot so please interact with caution to me! I can feel isolated when some of my comments are also ignored.
 
