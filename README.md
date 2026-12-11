@@ -16,4 +16,4 @@ I can sometimes be $\color{#FF1744}{\text{TOO MUCH}}$ of a enthusiastic person, 
 
 <br clear="right">
 
-<img src="https://i.ibb.co/YThrd1zt/Untitled278-20261211142151.png" width="600">
+<img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="600">
