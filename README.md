@@ -53,4 +53,6 @@ $\color{#C8A2FF}{\text{α ѕмαℓℓ яємιη∂єя αвσυт муѕєℓ�
 
 </details>
 
+<br clear="topright">
+
 <br clear="left">
