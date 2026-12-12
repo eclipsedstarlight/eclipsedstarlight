@@ -35,8 +35,6 @@ $\color{#C8A2FF}{\text{α ѕмαℓℓ яємιη∂єя αвσυт муѕєℓ�
 
  I dislike friendship jokes, those jokes like for example $\color{#EED4F9}{\text{"I don't want to be friends because blah blah blah"}}$ I really dislike it. I don't like those jokes, I hate them ALOT it makes me feel manipulated for no reason so please don't make friendship jokes to me or around me. ⊹  𓈈   𓂂
 
-<img src="https://cdn.phototourl.com/anon/2026-12-11-dd21aebe-2357-43c9-94a2-754c56932c36.png" width="200" align="left">
-
 </details>
 
 <img src="https://i.ibb.co/tPzxPfKx/Untitled278-20261211142613.png" width="500">
